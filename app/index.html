@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixe o app Ana Cosentino</title>
+<meta property="og:title" content="Baixe o app Ana Cosentino">
+<meta property="og:description" content="A loja de patchwork e quilting no seu celular.">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#faf6f0;color:#2a211b;font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center}
+main{padding:24px 16px;max-width:360px}
+h1{font:600 28px/1.2 Georgia,serif;margin:0 0 8px}
+a.btn{display:block;margin-top:14px;padding:15px;border-radius:12px;background:#b4532a;color:#fff;text-decoration:none;font-weight:600}
+a.site{display:inline-block;margin-top:22px;color:#7a6c60}
+</style>
+</head>
+<body>
+<main>
+<h1>Baixe o app Ana Cosentino</h1>
+<p>A loja de patchwork e quilting no seu celular.</p>
+<a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.magazord.site.anacosentino">Baixar no Android</a>
+<a class="btn" id="ios" href="https://apps.apple.com/br/app/loja-ana-cosentino/id6473792859">Baixar no iPhone</a>
+<a class="site" href="https://www.anacosentino.com.br/">Ir para o site da loja</a>
+</main>
+<script>
+var ua = navigator.userAgent;
+var alvo = /android/i.test(ua) ? 'android'
+  : (/iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) ? 'ios' : null;
+if (alvo) location.replace(document.getElementById(alvo).href);
+</script>
+</body>
+</html>
